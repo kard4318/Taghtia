@@ -58,3 +58,6 @@ Thumbs.db
 
 # Tables de synthèse du rapport (petites)
 !reports/tables/*.csv
+
+# Modèles entraînés (lourds) ; la fiche .json reste versionnée
+models/*.joblib

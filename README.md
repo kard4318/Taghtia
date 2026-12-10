@@ -15,6 +15,9 @@ et Survey123.
 > ces positions ne servent qu'à la visualisation. Le modèle est entraîné sur des données réelles : cible Ookla,
 > relief, population, occupation du sol, routes. Voir [`reports/02_pipeline_report.md`](reports/02_pipeline_report.md).
 
+**Pour la soutenance** : [`reports/03_guide_presentation.md`](reports/03_guide_presentation.md) explique l'origine des données,
+le modèle d'IA (forêts aléatoires), la validation, les résultats, les limites, un plan de diapositives et les questions probables.
+
 ## Pipeline
 
 | Phase | Contenu | Notebook / module | État |
@@ -23,10 +26,10 @@ et Survey123.
 | 1 | Données ouvertes : Ookla (4 trimestres, lecture S3), limites geoBoundaries, WorldPop, OSM Geofabrik, MNT Copernicus et WorldCover (lecture à distance) | `io.py`, `features.py` | ✅ (OpenCelliD intégré ; VIIRS : compte requis) |
 | 2 | Préparation : cible Ookla par tuile, statistiques par gouvernorat, choix de la zone pilote, sites synthétiques | `02_preparation.ipynb`, `sites.py` | ✅ |
 | 3 | Grille Ookla z16 et variables par tuile, gouvernorat par gouvernorat (cache `data/processed/gov/`) | `03_features.ipynb`, `national.py`, `grid.py`, `features.py` | ✅ |
-| 4 | Forêt aléatoire, validation croisée spatiale, prédiction, classification blanche / grise / couverte | `04_model.ipynb`, `model.py` | ✅ |
+| 4 | Forêts aléatoires (classifieur + régression), validation croisée spatiale, explicabilité, prédiction nationale, sauvegarde du modèle (`models/`) | `04_model.ipynb`, `model.py` | ✅ |
 | 5 | Score de priorité des lieux (écoles, santé, routes, forêts), checklist terrain et formulaire Survey123 | `05_scoring_places.ipynb`, `scoring.py`, `survey.py` | ✅ |
 | 6 | Publication ArcGIS Online (cartes web, Dashboard, Experience Builder) | `arcgis/README.md`, `outputs/` | ⏳ manuel |
-| 7 | Validation terrain (Survey123) et itération du modèle | `arcgis/` | ⏳ |
+| 7 | Validation terrain : comparaison mesures Survey123 ↔ prédictions | `06_validation_terrain.ipynb`, `validation.py` | ✅ code prêt, ⏳ mesures |
 
 ### Zone d'étude
 
@@ -47,15 +50,18 @@ les opérateurs pour les variables du modèle. Pour une version plus récente : 
 Taghtia/
 ├── Dataset/Dataset/          # fichiers bruts OSS (4G 5,7 Go, 5G 0,76 Go) — jamais modifiés
 ├── data/
-│   ├── external/             # données ouvertes : ookla/ boundaries/ worldpop/ osm/ opencellid/ (+ dem/ viirs/ worldcover/ réservés)
-│   ├── interim/              # cells_*.parquet, ookla_tiles_tun.parquet, antenna_positions.*, sites_oss_synthetic.parquet, rasters/
-│   └── processed/            # grille finale avec variables et prédictions
-├── notebooks/                # 01 à 05, tous exécutables
-├── src/taghtia/              # config, io, cleaning, sites, grid, features, model, scoring
-├── arcgis/                   # projet Pro et notes de publication AGOL
-├── reports/                  # 01_data_report.md, figures/, tables/
+│   ├── external/             # données ouvertes : ookla/ boundaries/ worldpop/ osm/ opencellid/ survey123/ …
+│   ├── interim/              # parquet intermédiaires, antennes, rasters/ (cache)
+│   └── processed/            # gov/ (cache par gouvernorat), variables et prédictions par tuile
+├── notebooks/                # 01 à 06, tous exécutables (run_pipeline.py)
+├── src/taghtia/              # config, io, cleaning, sites, grid, features, national, model, scoring, survey, validation
+├── models/                   # modèle entraîné (.joblib, non versionné) + fiche .json
+├── tests/                    # tests unitaires (pytest)
+├── arcgis/                   # notes de publication ArcGIS Online, formulaires Survey123
+├── reports/                  # rapports 01-03, figures/, tables/
 ├── outputs/                  # couches prêtes pour ArcGIS Online
-├── config.yaml               # paramètres éditables (seuils, CRS, zone pilote…)
+├── run_pipeline.py           # exécute les notebooks dans l'ordre
+├── config.yaml               # paramètres éditables (seuils, CRS, zone d'étude…)
 └── requirements.txt
 ```
 
@@ -63,13 +69,24 @@ Taghtia/
 
 ```powershell
 py -3.12 -m venv .venv
-.venv\Scripts\python -m pip install -r requirements.txt
+.venv\Scripts\activate
+pip install -r requirements.txt
 
-# Rejouer le pipeline (01 : ~15 min ; 02 : ~3 min ; 03-05 : ~5 min ; téléchargements la 1re fois)
-cd notebooks
-foreach ($nb in "01_exploration","02_preparation","03_features","04_model","05_scoring_places") {
-  ..\.venv\Scripts\jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=-1 "$nb.ipynb"
-}
+python run_pipeline.py            # tout le pipeline (01 -> 06) ; ~1 h la 1re fois (téléchargements)
+python run_pipeline.py 04 05      # seulement certaines étapes
+python run_pipeline.py --from 03  # de l'étape 03 à la fin
+python -m pytest -q               # tests unitaires (tests/)
+```
+
+Réutiliser le modèle entraîné sans réentraîner :
+
+```python
+import sys; sys.path.insert(0, "src")
+import pandas as pd
+from taghtia import model
+bundle = model.load_bundle("models/taghtia_rf_tunisie.joblib")      # fiche lisible : models/taghtia_rf_tunisie.json
+T = pd.read_parquet("data/processed/tiles_features_tunisie.parquet")
+pred = model.predict_with_bundle(bundle, T)                         # classe, probabilités, débit estimé
 ```
 
 Lecture rapide en Python :
@@ -83,5 +100,5 @@ for chunk in iter_kpi_chunks("5G"):                # fichier complet, par morcea
     chunk = clean_chunk(chunk, "5G")
 ```
 
-Tous les paramètres (chemins, seuils 5 / 20 Mbit/s, CRS, taille de maille, gouvernorat pilote) sont dans
+Tous les paramètres (chemins, seuils 5 / 20 Mbit/s, CRS, zone d'étude, gouvernorat pilote) sont dans
 `config.yaml`.

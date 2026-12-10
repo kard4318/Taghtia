@@ -1,0 +1,52 @@
+{
+  "features": [
+    "elev_mean",
+    "elev_std",
+    "slope_mean",
+    "pop",
+    "pop_density_km2",
+    "road_km_per_km2",
+    "main_road_km_per_km2",
+    "lc_arbres_pct",
+    "lc_arbustes_pct",
+    "lc_prairie_pct",
+    "lc_cultures_pct",
+    "lc_bati_pct",
+    "lc_sol_nu_pct",
+    "lc_eau_pct",
+    "lc_zone_humide_pct",
+    "dist_real_m",
+    "dist_real2_m",
+    "n_real_2km",
+    "n_real_5km"
+  ],
+  "thresholds": {
+    "t_blanche": 0.43248889208206565,
+    "t_faible": 0.7251502047195298
+  },
+  "labels": [
+    "zone blanche",
+    "zone grise",
+    "couvert"
+  ],
+  "metrics": {
+    "r2_log": 0.233,
+    "mae_mbps": 32.894,
+    "balanced_acc": 0.479,
+    "recall_blanche": 0.164,
+    "recall_faible": 0.726,
+    "auc_blanche": 0.793,
+    "auc_faible": 0.759
+  },
+  "info": {
+    "zone": "Tunisie",
+    "tuiles_entrainement": 9426,
+    "tuiles_predites": 611966,
+    "min_tests": 3,
+    "jeu_variables": "B_+antennes_reelles",
+    "validation": "spatiale, blocs de 5 km, 5 plis",
+    "cible": "débit DL Ookla (log1p Mbit/s)"
+  },
+  "sklearn_version": "1.10.0",
+  "created": "2026-12-10 19:45"
+}

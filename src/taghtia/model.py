@@ -1,14 +1,20 @@
-"""Modèle de prédiction du débit descendant par tuile (forêt aléatoire).
+"""Modèles d'apprentissage automatique (forêts aléatoires) de la couverture mobile par tuile.
 
-* Cible : débit DL moyen Ookla par tuile (``avg_d_mbps``, moyenne pondérée par les
-  tests sur 4 trimestres), modélisée en ``log1p`` (distribution très asymétrique).
+Deux modèles sont entraînés sur les tuiles Ookla mesurées (au moins ``model.min_tests`` tests) :
+
+* **classifieur** (``RandomForestClassifier``, classes équilibrées) : probabilités *zone blanche /
+  zone grise / couvert* ; la classe finale est obtenue par des seuils calibrés (``fit_thresholds``) ;
+* **régression** (``RandomForestRegressor``) : débit DL en ``log1p(Mbit/s)``.
+
+* Cible : débit DL moyen Ookla par tuile (``avg_d_mbps``, moyenne pondérée par les tests sur 4 trimestres).
 * Poids : ``sqrt(tests)`` — une tuile mesurée 100 fois est plus fiable qu'une tuile mesurée une fois.
-* Validation : **validation croisée spatiale** par blocs de 5 km (GroupKFold), pour
-  ne pas surestimer la performance à cause de l'autocorrélation spatiale.
+* Validation : **validation croisée spatiale** par blocs de 5 km (GroupKFold), pour ne pas surestimer
+  la performance à cause de l'autocorrélation spatiale.
+* Sauvegarde : ``save_bundle`` / ``load_bundle`` (modèles + variables + seuils + métriques).
 
-Biais connu : Ookla ne mesure que là où des utilisateurs testent, donc surtout là où
-il y a déjà du réseau. Les tuiles vides de mesures, sans antenne visible ni proche, sont
-classées « zone blanche » par règle (``classify_coverage``), pas par le modèle.
+Biais connu : Ookla ne mesure que là où des utilisateurs testent, donc surtout là où il y a déjà du
+réseau. La règle « aucune antenne proche ni visible → zone blanche » (``apply_no_signal_rule``) existe
+mais est désactivée par défaut (``model.no_signal_rule``) : l'inventaire d'antennes est partiel.
 """
 from __future__ import annotations
 
@@ -228,3 +234,66 @@ def classify_from_proba(p_blanche, p_faible, thr: dict) -> np.ndarray:
     p_blanche, p_faible = np.asarray(p_blanche), np.asarray(p_faible)
     return np.where(p_blanche >= thr["t_blanche"], COVERAGE_LABELS[0],
                     np.where(p_faible >= thr["t_faible"], COVERAGE_LABELS[1], COVERAGE_LABELS[2]))
+
+
+
+# --------------------------------------------------------------------------
+# Sauvegarde / chargement du modèle entraîné
+# --------------------------------------------------------------------------
+def save_bundle(path, reg, clf, features: list[str], thresholds: dict, metrics: dict | None = None,
+                info: dict | None = None):
+    """Enregistre les deux modèles + tout ce qu'il faut pour prédire (joblib) et une fiche JSON lisible."""
+    import json
+    import time
+    from pathlib import Path
+
+    import joblib
+    import sklearn
+
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    meta = {"features": list(features), "thresholds": thresholds, "labels": list(COVERAGE_LABELS),
+            "metrics": metrics or {}, "info": info or {}, "sklearn_version": sklearn.__version__,
+            "created": time.strftime("%Y-%m-%d %H:%M")}
+    joblib.dump({"regressor": reg, "classifier": clf, **meta}, path, compress=3)
+    path.with_suffix(".json").write_text(json.dumps(meta, indent=2, ensure_ascii=False, default=float),
+                                         encoding="utf-8")
+    return path
+
+
+def load_bundle(path) -> dict:
+    import joblib
+
+    return joblib.load(path)
+
+
+def predict_with_bundle(bundle: dict, table: pd.DataFrame) -> pd.DataFrame:
+    """Applique un modèle sauvegardé à une table de variables (mêmes colonnes que ``bundle['features']``)."""
+    feats = bundle["features"]
+    X = table[feats].astype("float64").fillna(0)
+    out = pd.DataFrame(index=table.index)
+    out["dl_mbps_pred"] = np.expm1(bundle["regressor"].predict(X))
+    P = _proba_ordered(bundle["classifier"], X)
+    out["p_blanche"], out["p_grise"], out["p_couvert"] = P[:, 0], P[:, 1], P[:, 2]
+    out["p_faible"] = P[:, 0] + P[:, 1]
+    out["coverage_class"] = classify_from_proba(out["p_blanche"], out["p_faible"], bundle["thresholds"])
+    return out
+
+
+# --------------------------------------------------------------------------
+# Explicabilité : dépendance partielle
+# --------------------------------------------------------------------------
+def partial_dependence_faible(clf, X: pd.DataFrame, feature: str, n_points: int = 20,
+                              sample: int = 3000, random_state: int = 42) -> pd.DataFrame:
+    """Probabilité moyenne de couverture faible quand on fixe ``feature`` à différentes valeurs
+    (les autres variables gardent leurs valeurs réelles). Montre *comment* le modèle utilise la variable."""
+    Xs = X.sample(min(sample, len(X)), random_state=random_state).astype("float64")
+    v = Xs[feature]
+    grid = np.unique(np.quantile(v, np.linspace(0.02, 0.98, n_points)))
+    rows = []
+    for g in grid:
+        Xg = Xs.copy()
+        Xg[feature] = g
+        P = _proba_ordered(clf, Xg)
+        rows.append({"value": g, "p_faible": float((P[:, 0] + P[:, 1]).mean()), "p_blanche": float(P[:, 0].mean())})
+    return pd.DataFrame(rows)
