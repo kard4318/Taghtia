@@ -1,0 +1,70 @@
+# Taghtia — paramètres éditables du projet
+# Les chemins sont relatifs à la racine du projet.
+
+paths:
+  raw_dir: Dataset/Dataset          # fichiers bruts (lecture seule, jamais modifiés)
+  raw_4g: Output_ALL_4G_KPI.csv
+  raw_5g: Output_ALL_5G_KPI.csv
+  external_dir: data/external
+  interim_dir: data/interim
+  processed_dir: data/processed
+  figures_dir: reports/figures
+  outputs_dir: outputs
+
+raw_csv:
+  header_line: 7          # ligne (1-based) contenant les noms de colonnes (6 lignes de préambule OSS avant)
+  footer_prefix: "Total"  # dernière ligne "Total N Records,..." à ignorer
+  na_values: ["NIL", "", "/0"]
+  chunksize: 1000000
+
+external:
+  boundaries_adm0: data/external/boundaries/tun_adm0.geojson   # geoBoundaries (OSM), ODbL
+  boundaries_adm1: data/external/boundaries/tun_adm1.geojson   # 24 gouvernorats
+  worldpop_1km: data/external/worldpop/tun_ppp_2020_1km_Aggregated_UNadj.tif
+  worldpop_100m: data/external/worldpop/tun_ppp_2020_constrained.tif   # WorldPop 2020 constrained 100 m
+  ookla_dir: data/external/ookla                               # ookla_mobile_tun_<annee>q<trim>.parquet (io.extract_ookla_s3)
+  ookla_tunisia: data/interim/ookla_mobile_tun_clipped.parquet  # tous trimestres, découpé sur la frontière
+  opencellid: data/external/opencellid/605.csv.gz              # à fournir (token personnel OpenCelliD)
+
+synthetic_sites:          # géolocalisation SYNTHÉTIQUE des sites OSS (voir src/taghtia/sites.py)
+  mnc: auto               # opérateur des fichiers OSS inconnu (anonymisés) : "auto" = MNC dont le nb d eNB OpenCelliD est le plus proche du nb de sites OSS
+  seed: 42
+  w_traffic: 1.0
+  w_cells: 0.5
+  w_nr: 1.0
+  rank_noise: 0.15        # 0 = appariement trafic↔population parfait (irréaliste)
+  alpha: 0.9              # repli sans OpenCelliD : probabilité ∝ population^alpha (1 = suit la population, <1 = plus rural)
+  min_spacing_m: 300      # distance minimale entre positions synthétiques
+
+crs:
+  geographic: "EPSG:4326"
+  projected: "EPSG:32632"   # UTM 32N — couvre la Tunisie (7.5–11.6°E)
+
+tunisia_bbox:              # contrôle de validité des coordonnées
+  lat_min: 30.2
+  lat_max: 37.6
+  lon_min: 7.5
+  lon_max: 11.6
+
+grid:
+  type: ookla_z16           # "ookla_z16" (tuiles quadkey Ookla, ~490 m en Tunisie, jointure directe avec la cible) ou "fixed"
+  cell_size_m: 600
+
+thresholds:                 # débit descendant (Mbit/s) pour la classification des tuiles
+  zone_blanche_max_mbps: 5    # < 5 Mbit/s (ou aucune couverture) -> zone blanche
+  zone_grise_max_mbps: 20     # 5–20 Mbit/s -> zone grise ; >= 20 -> couvert
+
+study_area: Tunisie          # zone de travail des notebooks 03-05 : "Tunisie" (24 gouvernorats) ou un nom de gouvernorat
+
+pilot_area:
+  governorate: Nabeul      # choisi par notebook 02 (score : mesures Ookla + part de tuiles faibles) ; alternative : Jendouba (forêts)
+  buffer_km: 10
+
+features:
+  antenna_radii_km: [2, 5]
+
+model:
+  random_state: 42
+  n_spatial_folds: 5
+  min_tests: 3             # tuiles Ookla avec >= 3 tests (une tuile à 1 test est très bruitée)
+  no_signal_rule: false    # "aucune antenne visible ni à < 10 km -> zone blanche" : seulement avec un inventaire d antennes COMPLET

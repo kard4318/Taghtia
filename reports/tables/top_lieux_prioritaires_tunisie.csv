@@ -1,0 +1,31 @@
+rank_global,governorate,place_type,subtype,name,coverage_class,dl_mbps_pred,pop_served,size_weak,priority_score
+1,Nabeul,sante,hospital,Polyclinique du Cap Bon,zone blanche,18.88,12522.21,,7.65
+2,Kasserine,sante,hospital,Sbeitla Regional Hospital,zone blanche,11.96,12252.44,,7.63
+3,Gafsa,sante,hospital,مستوصف حي سيدي عبدالقادر,zone blanche,16.27,10002.73,,7.5
+4,Monastir,sante,yes,Hôpital Circonscription Menzel Ennour,zone blanche,23.09,9832.37,,7.49
+5,Zaghouan,sante,yes,Centre de Santé de Base El Amayem,zone blanche,25.06,3154.09,,6.75
+6,Kasserine,sante,yes,الدائرة الصحية سبيبة مركز الصحة الأساسية الغلايقية,zone blanche,21.9,2272.38,,6.54
+7,Sidi Bouzid,sante,clinic,مركز الصحة الأساسية الطويلة بئر بوزيد,zone blanche,13.82,1119.38,,6.07
+8,Mahdia,sante,yes,Dispensaire Oued Guellat,zone blanche,17.66,989.02,,5.99
+9,Sfax,ecole,school,معهد بئر علي بن خليفة,zone blanche,27.16,28794.32,,5.46
+10,Sidi Bouzid,ecole,school,Collège Ibn Ennafis Jelma,zone blanche,15.16,22111.61,,5.34
+11,Kairouan,ecole,school,Lycée Pilote de Kairouan,zone blanche,25.83,18275.47,,5.26
+12,Kairouan,ecole,school,Ibn Abi Dhiaf,zone blanche,22.29,16743.1,,5.22
+13,Kasserine,sante,yes,مركز الصحة الأساسية الكنترة المستشفى المحلي بسبيبة,zone blanche,22.39,255.83,,5.11
+14,Monastir,ecole,school,,zone blanche,14.62,12332.38,,5.09
+15,Gafsa,ecole,school,المدرسة الإبتدئية حي النور,zone blanche,16.27,11261.51,,5.05
+16,Sfax,ecole,university,المبيت الجامعي للفتيات سيدي منصور,zone blanche,21.88,10076.32,,5.0
+17,Gabès,sante,yes,مستوصف اولاد ضو,zone blanche,14.66,212.91,,5.0
+18,Médenine,ecole,school,,zone blanche,14.76,9702.45,,4.99
+19,Sidi Bouzid,ecole,school,معهد ابن الجزار,zone blanche,17.79,9339.63,,4.97
+20,Nabeul,ecole,school,المدرسة الإعدادية بالهوارية,zone blanche,24.12,9309.65,,4.97
+21,Béja,ecole,school,,zone blanche,20.17,6900.47,,4.84
+22,Nabeul,ecole,school,Collège Bou Argoub,zone blanche,14.99,6795.71,,4.83
+23,Nabeul,ecole,school,Lycée Seondaire Bou Argoub,zone blanche,14.99,6282.57,,4.8
+24,Kairouan,ecole,school,École Primaire El Houareb,zone blanche,14.75,5501.5,,4.74
+25,Nabeul,ecole,college,مركز التكوين المهني الفلاحي بتاكلسة نابل,zone blanche,15.6,5234.55,,4.72
+26,Kairouan,ecole,school,Collège Ain Jloula,zone blanche,20.76,3891.52,,4.59
+27,Mahdia,ecole,school,Lycée Secondaire Ouled Chamekh,zone blanche,19.0,3861.19,,4.59
+28,Monastir,ecole,school,Collège Amira Touazra,zone blanche,19.77,3412.78,,4.53
+29,Zaghouan,ecole,school,المدرسة الابتدائية العمايم,zone blanche,25.06,3154.09,,4.5
+30,Monastir,ecole,school,Collège Amirat El Hojjaj,zone blanche,19.33,2902.32,,4.46

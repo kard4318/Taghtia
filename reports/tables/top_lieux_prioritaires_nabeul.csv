@@ -1,0 +1,26 @@
+rank_global,place_type,subtype,name,coverage_class,dl_mbps_pred,pop_served,size_weak,priority_score
+1,sante,hospital,Polyclinique du Cap Bon,zone blanche,13.19,12522.21,,7.65
+2,ecole,school,المدرسة الإعدادية بالهوارية,zone blanche,20.26,9309.65,,4.97
+3,ecole,school,Collège Bou Argoub,zone blanche,10.98,6795.71,,4.83
+4,ecole,school,Lycée Seondaire Bou Argoub,zone blanche,10.98,6282.57,,4.8
+5,sante,hospital,Hôpital De Haouaria,zone grise,17.65,9313.32,,3.73
+6,sante,hospital,Hôpital de Soliman,zone grise,32.34,8055.68,,3.68
+7,sante,hospital,Clinique Menzel Horr,zone grise,24.49,4516.61,,3.49
+8,ecole,school,المدرسة الإبتدائية الأثلاث,zone blanche,11.55,152.52,,3.19
+9,sante,clinic,مركز الصحة الاساسية بالحمادة و القرشين,zone grise,20.75,681.69,,2.88
+10,ecole,school,مدرسة طارق ابن زياد,zone grise,25.38,40746.88,,2.81
+11,ecole,school,,zone grise,23.81,21776.29,,2.67
+12,ecole,school,Lycée Secondaire Menzel Bou Zelfa,zone grise,39.12,19955.85,,2.65
+13,ecole,school,École Primaire SIDI BOUYAHYA,zone grise,25.53,19411.72,,2.64
+14,ecole,school,Lycée 2 Mars Korba,zone grise,22.53,19077.1,,2.64
+15,ecole,school,Lycée Technique de Grombalia,zone grise,21.15,16064.36,,2.6
+16,ecole,school,معهد ابن سينا بقرمبالية,zone grise,21.15,15473.21,,2.59
+17,ecole,school,Lycée Secondaire Mohamed Boudhina,zone grise,29.31,10423.33,,2.51
+18,sante,yes,مركز رعاية الصحية الأساسية الدويخة,zone grise,22.03,208.38,,2.49
+19,ecole,school,المدرسة الإبتدائية الميدة,zone grise,21.91,7721.69,,2.44
+20,ecole,school,Collège El Mida,zone grise,16.55,7573.15,,2.44
+21,ecole,school,LYCEE SECONDAIRE EL MIDA,zone grise,22.66,7539.09,,2.44
+22,ecole,school,Lycée secondaire Bourguiba de Hammam El Ghezez,zone grise,18.32,7056.39,,2.42
+23,ecole,college,Centre Sectoriel de Formation en Bâtiment de Soliman,zone grise,23.77,6290.24,,2.4
+24,ecole,college,مركز التكوين المهني الفلاحي بتاكلسة نابل,zone grise,14.59,5234.55,,2.36
+25,ecole,school,Collège Takelsa,zone grise,21.75,5137.38,,2.36

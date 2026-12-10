@@ -1,0 +1,60 @@
+# Environnement
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Données brutes (plusieurs Go) et dérivées
+Dataset/
+dataset/
+data/**/*
+!data/**/
+!data/**/.gitkeep
+outputs/**/*
+!outputs/.gitkeep
+
+# Fichiers volumineux / SIG
+*.csv
+*.parquet
+*.tif
+*.tiff
+*.gpkg
+*.zip
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.gz
+*.pbf
+*.nc
+*.ovr
+*.aux.xml
+
+# ArcGIS Pro : projets, géodatabases, paquets, caches
+*.aprx
+*.gdb/
+*.ppkx
+*.mpkx
+*.lpkx
+*.tpkx
+*.vtpk
+*.atbx
+arcgis/**/.backups/
+arcgis/**/Index/
+arcgis/**/ImportLog/
+arcgis/**/GpMessages/
+*.lock
+
+# Secrets
+.env
+*.env
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Tables de synthèse du rapport (petites)
+!reports/tables/*.csv

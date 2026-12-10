@@ -1,0 +1,4 @@
+,r2_log,mae_mbps,balanced_acc,recall_blanche,recall_faible,auc_blanche,auc_faible,éligible
+A_environnement,0.294,28.262,0.479,0.275,0.779,0.797,0.752,True
+B_+antennes_reelles,0.291,28.513,0.463,0.176,0.76,0.79,0.746,True
+C_+toutes_antennes,0.304,28.342,0.476,0.235,0.783,0.789,0.755,False

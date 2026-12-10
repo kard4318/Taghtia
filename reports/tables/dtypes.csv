@@ -1,0 +1,110 @@
+,4G,5G
+time,datetime64[us],datetime64[us]
+site,string,string
+duplex,string,
+cell,string,string
+local_cell_id,string,
+site_3,string,string
+integrity,float32,float32
+cqi,float32,float32
+cssr_pct,float32,
+congestion_pct,float32,
+dl_traffic_gb,float32,float32
+FT_4G/LTE DL&UL TRAFFIC VOLUME (GBYTES),float32,
+drop_rate_pct,float32,float32
+FT_4G/LTE DROP CALL RATE - VOLTE(%),float32,
+FT_4G/LTE DROP CALL RATE FOR CARRIER AGREGGATION(%),float32,
+FT_4G/LTE eRAN Drop Call Rate MAJ (without VoLTE),float32,
+FT_4G/LTE PAGING DISCARD RATE,float32,
+dl_delay_ms,float32,
+ul_traffic_gb,float32,float32
+FT_4G/LTE VOLTE TRAFFIC VOLUME (GBYTES),float32,
+FT_AVE 4G/LTE DL THRPUT (ALL) (KBITS/SEC),float32,
+dl_user_thp_kbps_all,float32,
+dl_user_thp_kbps,float32,float32
+FT_AVE 4G/LTE UL THRPUT (ALL) (KBITS/SEC),float32,
+FT_Ave 4G/LTE UL User Thrput (ALL) (kbps),float32,
+FT_AVERAGE NB OF CA UEs RRC CONNECTED(number),float32,
+users_rrc,float32,float32
+FT_AVERAGE NUMBER OF UE QUEUED DL,float32,
+FT_AVERAGE NUMBER OF UE QUEUED UL,float32,
+FT_AVERAGE NUMBER OF UE SCHEDULED PER ACTIVE TTI DL (FDD)(number),float32,
+FT_AVERAGE NUMBER OF UE SCHEDULED PER ACTIVE TTI UL (TDD),float32,
+FT_AVERAGE NUMBER OF UE SCHEDULED PER TTI DL(number),float32,
+FT_AVERAGE NUMBER OF UE SCHEDULED PER TTI UL(number),float32,
+FT_AVERAGE NUMBER OF VOIP UESERS IN A CELL(number),float32,
+FT_CA USERS THROUGHPUT(kbit/s),float32,
+FT_CS FALLBACK SUCCESS RATE (4G SIDE ONLY),float32,
+FT_CS FALLBACK TO WCDMA RATIO,float32,
+erab_sr_pct,float32,
+FT_ERAB SETUP SUCCESS RATE (ALL)(%),float32,
+FT_ERAB SETUP SUCCESS RATE (init),float32,
+FT_INTER-RAT HO RATIO (LTE TO WCDMA),float32,
+FT_INTER-RAT HO SUCCESS RATE (LTE TO GSM),float32,
+FT_INTER-RAT HO SUCCESS RATE (LTE TO WCDMA),float32,
+FT_INTER-RAT HO SUCCESS RATE FOR SRVCC (LTE TO GSM)(%),float32,
+FT_INTER-RAT HO SUCCESS RATE FOR SRVCC (LTE TO WCDMA)(%),float32,
+FT_INTRA-RAT HO SUCCESS RATE(%),float32,
+prb_dl_pct,float32,float32
+prb_ul_pct,float32,float32
+rrc_sr_pct,float32,
+FT_S1 SUCCESS RATE,float32,
+ul_interf_dbm,float32,float32
+FT_VOLTE DEDICATED ERAB SETUP SUCCESS RATE(%),float32,
+dl_cell_thp_mbps,float32,
+dl_user_thp_mbps,float32,
+ul_cell_thp_mbps,float32,
+ul_user_thp_mbps,float32,
+nr_cell_id,,string
+FT_5G/NR DL&UL TRAFFIC VOLUME (GBYTES),,float32
+ul_user_thp_kbps,,float32
+users_nsa,,float32
+FT_AVG NB OF UE QUEUED DL(number),,float32
+FT_Inter-SgNB PSCell Change Success Rate (NSA)(%),,float32
+FT_Intra-SgNB PSCell Change SR(%),,float32
+drb_sr_pct,,float32
+FT_NSA SgNB Abnormal Release Rate(%),,float32
+FT_PRB used for PUSCH load,,float32
+FT_RRC_Max,,float32
+OG_5G/NR DL Traffic Volume,,float32
+OG_5G/NR NSA Drop Call Rate,,float32
+OG_5G/NR NSA Setup Success Rate,,float32
+OG_5G/NR UL Traffic Volume,,float32
+OG_Ave 5G/NR DL User Thrput (kbps),,float32
+OG_Ave 5G/NR UL User Thrput (kbps),,float32
+OG_Average Nb of NSA DC Users,,float32
+OG_Inter-SgNB PSCell Change Success Rate,,float32
+OG_Intra-SgNB PSCell Change Success Rate,,float32
+OG_N.User.RRCConn.Active.DL.Avg,,float32
+OG_Physical Resource Blocks Load DL,,float32
+OG_Physical Resource Blocks Load UL,,float32
+service_delay,,float32
+Uplink RBLER,,float32
+dl_user_thp_du_mbps,,float32
+ARCH_QoS SgNB Addition SR,,float32
+NSA SgNB addition success rate(%),,float32
+sgnb_add_sr_pct,,float32
+SgNB Addition Success Rate (CU),,float32
+N.NsaDc.DRB.Add.Att,,float32
+N.NsaDc.DRB.Add.Att.Fail.TNL.S1,,float32
+N.NsaDc.DRB.Add.Att.Fail.TNL.S1.Res,,float32
+N.NsaDc.DRB.Add.Att.Fail.TNL.X2,,float32
+N.NsaDc.DRB.Add.Att.Fail.TNL.X2.Res,,float32
+N.NsaDc.DRB.Add.Att.Succ,,float32
+N.NsaDc.DRB.Add.Succ,,float32
+N.NsaDc.InterSgNB.SgNB.Add.Ack,,float32
+N.NsaDc.InterSgNB.SgNB.Add.Att,,float32
+N.NsaDc.InterSgNB.SgNB.Add.Succ,,float32
+N.NsaDc.SgNB.Add.Ack,,float32
+N.NsaDc.SgNB.Add.Att,,float32
+N.NsaDc.SgNB.Add.Att__dup1,,float32
+N.NsaDc.SgNB.Add.Fail.Radio,,float32
+N.NsaDc.SgNB.Add.Fail.Radio.License,,float32
+N.NsaDc.SgNB.Add.Fail.Radio.NoRes,,float32
+N.NsaDc.SgNB.Add.Fail.Radio.UeCapability,,float32
+N.NsaDc.SgNB.Add.Fail.TNL,,float32
+N.NsaDc.SgNB.Add.Succ,,float32
+N.NsaDc.SgNB.Add.Succ__dup1,,float32
+N.NsaDc.SgNB.Rel.InitialAdd.RachFail,,float32
+SgNB Addition Success Rate(%),,float32
+SgNB Addition Success Rate(Failure Times),,float32

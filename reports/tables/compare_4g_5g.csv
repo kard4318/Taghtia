@@ -1,0 +1,8 @@
+,4G,5G
+cellules,30062.0,3625.0
+cellules jamais actives,3036.0,118.0
+trafic DL total (TB),46644.8984375,15739.0
+"débit DL utilisateur pondéré trafic, médiane cellules (Mbit/s)",14.699999809265137,30.299999237060547
+"CQI moyen, médiane cellules",9.65,11.42
+"charge PRB DL, médiane cellules (%)",32.5,9.0
+"interférence UL, médiane cellules (dBm)",-115.7,-112.8

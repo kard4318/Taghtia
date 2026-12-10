@@ -1,0 +1,15 @@
+,4G,5G
+lignes,16063681,1858397
+colonnes,56,67
+sites,2823,1121
+cellules,30062,3625
+début,2026-03-21 00:00:00,2026-03-21 00:00:00
+fin,2026-04-20 16:00:00,2026-04-20 14:00:00
+heures attendues,737,735
+heures présentes,737,735
+heures manquantes,0,0
+lignes/heure (médiane),20484,2365
+lignes/heure (min),10815,1156
+doublons lignes entières,0,0
+"doublons (heure, nom de cellule)",13272,0
+"doublons (heure, site, cellule, id local)",0,0

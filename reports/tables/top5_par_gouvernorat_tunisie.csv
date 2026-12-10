@@ -1,0 +1,122 @@
+governorate,rank_in_governorate,rank_global,governorate,place_type,subtype,name,coverage_class,dl_mbps_pred,pop_served,size_weak,priority_score
+Ariana,1,260,Ariana,ecole,school,,zone grise,25.18,9096.79,,2.48
+Ariana,2,1637,Ariana,route_principale,primary,الطريق الوطنية تونس - بنزرت,zone grise,23.88,0.0,3.06,0.9
+Ariana,3,1773,Ariana,route_principale,primary,الطريق الوطنية تونس - بنزرت,zone grise,23.4,0.0,1.22,0.85
+Ariana,4,1859,Ariana,route_principale,secondary,,zone grise,24.3,0.0,3.01,0.81
+Ariana,5,1930,Ariana,foret,wood,,zone blanche,23.3,0.0,0.09,0.77
+Ben Arous,1,39,Ben Arous,sante,doctors,طب عام,zone grise,18.97,35549.13,,4.16
+Ben Arous,2,41,Ben Arous,sante,clinic,,zone grise,18.97,31884.54,,4.13
+Ben Arous,3,53,Ben Arous,sante,counselling,المركز الدولي للنهوض بالأشخاص ذوي الإعاقة بفوشانة,zone grise,20.24,19828.88,,3.97
+Ben Arous,4,57,Ben Arous,sante,doctors,mghira médicale,zone grise,20.3,18253.45,,3.95
+Ben Arous,5,146,Ben Arous,ecole,school,École privé ihsen,zone grise,19.54,43235.76,,2.82
+Bizerte,1,35,Bizerte,ecole,school,المدرسة الإعدادية هنشير الماثلين,zone blanche,17.01,1742.66,,4.24
+Bizerte,2,40,Bizerte,ecole,university,المدرسة العليا للفلاحة بماطر,zone blanche,21.81,1437.05,,4.16
+Bizerte,3,47,Bizerte,sante,health_post,مركز الصحة الأساسية برج العدواني,zone blanche,21.95,48.0,,4.04
+Bizerte,4,116,Bizerte,ecole,school,École Primaire de Jefna,zone blanche,15.93,145.74,,3.17
+Bizerte,5,129,Bizerte,sante,yes,مستوصف,zone grise,25.08,1045.81,,3.01
+Béja,1,21,Béja,ecole,school,,zone blanche,20.17,6900.47,,4.84
+Béja,2,68,Béja,sante,clinic,مستوصف عرقوب,zone grise,34.56,13369.05,,3.84
+Béja,3,73,Béja,sante,hospital,,zone grise,34.56,11064.69,,3.78
+Béja,3,73,Béja,sante,hospital,المستشفى الجهوي بمجاز الباب,zone grise,34.56,11064.69,,3.78
+Béja,5,87,Béja,sante,yes,مركز الصحة الاساسية صنف 2 بالطويلة,zone grise,35.26,6546.35,,3.61
+El Kef,1,139,El Kef,sante,yes,مركز الصحة الأساسية واد الرمل الكاف,zone grise,21.0,727.48,,2.9
+El Kef,2,229,El Kef,ecole,school,معهد السرس,zone grise,16.46,12396.44,,2.55
+El Kef,3,232,El Kef,ecole,school,المدرسة الإعدادية السرس 2,zone grise,26.92,11999.08,,2.54
+El Kef,4,258,El Kef,ecole,school,Lycée Ali El Hossari,zone grise,25.39,9256.67,,2.48
+El Kef,5,321,El Kef,ecole,school,Collège El Kalaa El Khasba,zone grise,28.34,5153.41,,2.36
+Gabès,1,17,Gabès,sante,yes,مستوصف اولاد ضو,zone blanche,14.66,212.91,,5.0
+Gabès,2,90,Gabès,sante,pharmacy,صيدلية رفيق,zone grise,32.07,6022.85,,3.58
+Gabès,3,159,Gabès,ecole,university,,zone grise,27.41,28611.61,,2.73
+Gabès,4,305,Gabès,ecole,school,المعهد الثانوي العرقوب,zone grise,32.93,5928.11,,2.39
+Gabès,5,335,Gabès,ecole,school,,zone grise,27.82,4476.5,,2.33
+Gabès,5,335,Gabès,ecole,school,Centre pilote éducation spécialisée Mareth,zone grise,27.82,4476.5,,2.33
+Gafsa,1,3,Gafsa,sante,hospital,مستوصف حي سيدي عبدالقادر,zone blanche,16.27,10002.73,,7.5
+Gafsa,2,15,Gafsa,ecole,school,المدرسة الإبتدئية حي النور,zone blanche,16.27,11261.51,,5.05
+Gafsa,3,72,Gafsa,sante,yes,,zone grise,21.43,11261.51,,3.79
+Gafsa,4,78,Gafsa,sante,hospital,المستشفى المحلي بالرديف,zone grise,32.28,8602.19,,3.7
+Gafsa,5,112,Gafsa,sante,hospital,HopHôpitalital Ouled Ouhiba,zone grise,29.53,2005.2,,3.23
+Jendouba,1,103,Jendouba,sante,pharmacy,صيدلية حمام بورقيبة,zone grise,23.95,2944.65,,3.35
+Jendouba,2,190,Jendouba,ecole,college,,zone grise,24.89,17185.44,,2.62
+Jendouba,3,212,Jendouba,sante,clinic,مركز رعاية الصحة الأساسية ببوصبع,zone grise,16.66,274.31,,2.58
+Jendouba,4,236,Jendouba,ecole,school,مدرسة إعدادية,zone grise,15.7,11520.14,,2.53
+Jendouba,5,245,Jendouba,ecole,school,المدرسة الثانوية فرنانة,zone grise,23.79,10465.99,,2.51
+Kairouan,1,11,Kairouan,ecole,school,Lycée Pilote de Kairouan,zone blanche,25.83,18275.47,,5.26
+Kairouan,2,12,Kairouan,ecole,school,Ibn Abi Dhiaf,zone blanche,22.29,16743.1,,5.22
+Kairouan,3,24,Kairouan,ecole,school,École Primaire El Houareb,zone blanche,14.75,5501.5,,4.74
+Kairouan,4,26,Kairouan,ecole,school,Collège Ain Jloula,zone blanche,20.76,3891.52,,4.59
+Kairouan,5,42,Kairouan,ecole,school,École Primaire Bir Msikine,zone blanche,20.84,1263.92,,4.1
+Kasserine,1,2,Kasserine,sante,hospital,Sbeitla Regional Hospital,zone blanche,11.96,12252.44,,7.63
+Kasserine,2,6,Kasserine,sante,yes,الدائرة الصحية سبيبة مركز الصحة الأساسية الغلايقية,zone blanche,21.9,2272.38,,6.54
+Kasserine,3,13,Kasserine,sante,yes,مركز الصحة الأساسية الكنترة المستشفى المحلي بسبيبة,zone blanche,22.39,255.83,,5.11
+Kasserine,4,82,Kasserine,sante,pharmacy,صيدلية بسمة موسى,zone grise,17.82,7272.22,,3.65
+Kasserine,5,85,Kasserine,ecole,school,Lycée Sidi Sehil,zone blanche,37.6,426.03,,3.63
+Kébili,1,132,Kébili,sante,yes,مركز الرعاية الصحية الأساسية بالشاربب,zone grise,21.35,890.18,,2.96
+Kébili,2,910,Kébili,route_principale,secondary,,zone blanche,25.7,0.0,0.62,1.32
+Kébili,3,1662,Kébili,route_principale,secondary,,zone blanche,25.19,0.0,0.03,0.89
+Kébili,4,1843,Kébili,route_principale,secondary,,zone grise,24.36,0.0,0.98,0.81
+Kébili,5,1939,Kébili,route_principale,secondary,,zone grise,30.75,0.0,13.26,0.76
+Mahdia,1,8,Mahdia,sante,yes,Dispensaire Oued Guellat,zone blanche,17.66,989.02,,5.99
+Mahdia,2,27,Mahdia,ecole,school,Lycée Secondaire Ouled Chamekh,zone blanche,19.0,3861.19,,4.59
+Mahdia,3,34,Mahdia,ecole,school,المدرسة الابتدائية ببوهلال العلي الجنوبية,zone blanche,22.54,1868.79,,4.27
+Mahdia,4,46,Mahdia,ecole,school,المدرسة الإبتدائية زردة,zone blanche,15.62,1091.76,,4.04
+Mahdia,5,49,Mahdia,ecole,school,المدرسة الإبتدائية بالكساسبة,zone blanche,18.62,1060.02,,4.03
+Manouba,1,80,Manouba,sante,yes,Centre de santé de base sanheja,zone grise,28.99,7483.69,,3.66
+Manouba,2,134,Manouba,ecole,school,,zone grise,26.15,70590.8,,2.92
+Manouba,3,277,Manouba,sante,yes,Centre de santé de base lansarine,zone grise,14.11,175.62,,2.44
+Manouba,4,280,Manouba,sante,yes,Centre de santé de base elmaleha,zone grise,21.05,172.65,,2.43
+Manouba,5,378,Manouba,ecole,school,Lycée Ibn Mandhour,zone grise,26.31,3077.55,,2.24
+Monastir,1,4,Monastir,sante,yes,Hôpital Circonscription Menzel Ennour,zone blanche,23.09,9832.37,,7.49
+Monastir,2,14,Monastir,ecole,school,,zone blanche,14.62,12332.38,,5.09
+Monastir,3,28,Monastir,ecole,school,Collège Amira Touazra,zone blanche,19.77,3412.78,,4.53
+Monastir,4,30,Monastir,ecole,school,Collège Amirat El Hojjaj,zone blanche,19.33,2902.32,,4.46
+Monastir,5,31,Monastir,ecole,school,École Primaire Ibn Khaldoun,zone blanche,15.42,2796.3,,4.45
+Médenine,1,18,Médenine,ecole,school,,zone blanche,14.76,9702.45,,4.99
+Médenine,2,70,Médenine,sante,yes,مركز الصحة الاساسية بحي النور,zone grise,26.81,11390.54,,3.79
+Médenine,3,92,Médenine,sante,hospital,,zone grise,20.88,5043.81,,3.53
+Médenine,4,111,Médenine,ecole,school,,zone blanche,16.75,175.0,,3.25
+Médenine,5,126,Médenine,sante,dispensory,مركز الصحة الأساسية ببازيم,zone grise,22.64,1167.01,,3.05
+Nabeul,1,1,Nabeul,sante,hospital,Polyclinique du Cap Bon,zone blanche,18.88,12522.21,,7.65
+Nabeul,2,20,Nabeul,ecole,school,المدرسة الإعدادية بالهوارية,zone blanche,24.12,9309.65,,4.97
+Nabeul,3,22,Nabeul,ecole,school,Collège Bou Argoub,zone blanche,14.99,6795.71,,4.83
+Nabeul,4,23,Nabeul,ecole,school,Lycée Seondaire Bou Argoub,zone blanche,14.99,6282.57,,4.8
+Nabeul,5,25,Nabeul,ecole,college,مركز التكوين المهني الفلاحي بتاكلسة نابل,zone blanche,15.6,5234.55,,4.72
+Sfax,1,9,Sfax,ecole,school,معهد بئر علي بن خليفة,zone blanche,27.16,28794.32,,5.46
+Sfax,2,16,Sfax,ecole,university,المبيت الجامعي للفتيات سيدي منصور,zone blanche,21.88,10076.32,,5.0
+Sfax,3,45,Sfax,sante,pharmacy,صيدلية بديعة الخراط حرم الرقيز,zone grise,29.62,25250.63,,4.05
+Sfax,4,63,Sfax,sante,hospital,المستشفى الجهوي بئر علي بن خليفة,zone grise,37.07,16243.17,,3.91
+Sfax,5,67,Sfax,sante,yes,مركز الصحة الأساسية الوسيط,zone grise,20.89,14108.06,,3.86
+Sidi Bouzid,1,7,Sidi Bouzid,sante,clinic,مركز الصحة الأساسية الطويلة بئر بوزيد,zone blanche,13.82,1119.38,,6.07
+Sidi Bouzid,2,10,Sidi Bouzid,ecole,school,Collège Ibn Ennafis Jelma,zone blanche,15.16,22111.61,,5.34
+Sidi Bouzid,3,19,Sidi Bouzid,ecole,school,معهد ابن الجزار,zone blanche,17.79,9339.63,,4.97
+Sidi Bouzid,4,36,Sidi Bouzid,sante,yes,مركز الصحة الأساسية بالزيتونة,zone blanche,13.41,64.35,,4.22
+Sidi Bouzid,5,37,Sidi Bouzid,ecole,school,École Primaire El Hawamed,zone blanche,24.55,1645.25,,4.22
+Siliana,1,51,Siliana,ecole,school,École Primaire Sidi Mansour,zone blanche,27.96,961.71,,3.98
+Siliana,2,62,Siliana,ecole,school,,zone blanche,21.97,871.54,,3.94
+Siliana,3,105,Siliana,sante,pharmacy,,zone grise,32.11,2859.43,,3.34
+Siliana,4,108,Siliana,ecole,school,,zone blanche,12.75,203.81,,3.31
+Siliana,5,117,Siliana,sante,yes,مركز الصحة الأساسية الحبابسة,zone grise,30.11,1411.45,,3.11
+Sousse,1,33,Sousse,sante,pharmacy,صيدلية الليل,zone grise,26.95,58582.14,,4.33
+Sousse,2,86,Sousse,sante,hospital,مستشفى النفيضة,zone grise,29.31,6900.48,,3.63
+Sousse,3,88,Sousse,sante,pharmacy,صيدلية عماد يوسف,zone grise,22.27,6334.44,,3.6
+Sousse,4,96,Sousse,sante,hospital,Hôpital militaire Enfidha,zone grise,18.88,4388.97,,3.48
+Sousse,5,115,Sousse,sante,clinic,سلوم,zone grise,20.36,1789.31,,3.19
+Tataouine,1,140,Tataouine,sante,yes,مركز الصحة الأساسية بالبساتين,zone grise,17.11,712.58,,2.89
+Tataouine,2,250,Tataouine,ecole,school,ibn khaldoun,zone grise,21.13,9861.08,,2.5
+Tataouine,2,250,Tataouine,ecole,school,École ibn khaldoun,zone grise,21.13,9861.08,,2.5
+Tataouine,4,354,Tataouine,ecole,school,,zone grise,23.7,3600.77,,2.28
+Tataouine,5,376,Tataouine,ecole,school,École Primaire Cité Ennour,zone grise,25.74,3119.25,,2.25
+Tozeur,1,218,Tozeur,ecole,school,,zone grise,22.19,13165.0,,2.56
+Tozeur,1,218,Tozeur,ecole,school,المدرسة الإبتدائية أبو الفضل النحوي,zone grise,22.19,13165.0,,2.56
+Tozeur,3,358,Tozeur,ecole,school,المدرسة الإعدادية عمر السعيدي,zone grise,28.84,3539.13,,2.27
+Tozeur,3,358,Tozeur,ecole,school,المدرسة الإعدادية عمر السعيدي,zone grise,28.84,3539.13,,2.27
+Tozeur,5,431,Tozeur,ecole,school,Lycée Hamma El Djerid,zone grise,34.57,1855.12,,2.13
+Tunis,1,38,Tunis,sante,dentist,,zone grise,26.69,37138.32,,4.18
+Tunis,2,191,Tunis,ecole,school,École Primaire Borj Chaker,zone grise,24.77,16881.11,,2.61
+Tunis,3,1127,Tunis,route_principale,secondary,,zone grise,30.67,0.0,6.98,1.15
+Tunis,4,1864,Tunis,route_principale,trunk,,zone grise,32.26,0.0,2.6,0.8
+Tunis,5,1880,Tunis,route_principale,trunk,,zone grise,32.75,0.0,2.58,0.79
+Zaghouan,1,5,Zaghouan,sante,yes,Centre de Santé de Base El Amayem,zone blanche,25.06,3154.09,,6.75
+Zaghouan,2,29,Zaghouan,ecole,school,المدرسة الابتدائية العمايم,zone blanche,25.06,3154.09,,4.5
+Zaghouan,3,32,Zaghouan,ecole,school,المدرسة الإبتدائية دوار الحاج عمر,zone blanche,19.85,2686.77,,4.43
+Zaghouan,4,106,Zaghouan,ecole,school,المدرسة الإبتدائية صوغاس الشمالية,zone blanche,14.09,212.16,,3.33
+Zaghouan,5,109,Zaghouan,sante,hospital,Centre Amel,zone grise,20.64,2522.29,,3.3

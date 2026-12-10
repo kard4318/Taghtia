@@ -1,0 +1,68 @@
+,n_missing,pct_missing
+FT_Inter-SgNB PSCell Change Success Rate (NSA)(%),340684,18.33
+OG_Inter-SgNB PSCell Change Success Rate,340684,18.33
+OG_Intra-SgNB PSCell Change Success Rate,271142,14.59
+FT_Intra-SgNB PSCell Change SR(%),271142,14.59
+dl_user_thp_kbps,108695,5.85
+dl_user_thp_du_mbps,108695,5.85
+OG_Ave 5G/NR DL User Thrput (kbps),108695,5.85
+ul_user_thp_kbps,103897,5.59
+OG_Ave 5G/NR UL User Thrput (kbps),103897,5.59
+OG_5G/NR NSA Drop Call Rate,86804,4.67
+drop_rate_pct,86804,4.67
+FT_NSA SgNB Abnormal Release Rate(%),86806,4.67
+NSA SgNB addition success rate(%),84175,4.53
+SgNB Addition Success Rate(%),84175,4.53
+SgNB Addition Success Rate (CU),84175,4.53
+drb_sr_pct,84167,4.53
+ARCH_QoS SgNB Addition SR,84175,4.53
+sgnb_add_sr_pct,84175,4.53
+OG_5G/NR NSA Setup Success Rate,84175,4.53
+service_delay,81779,4.4
+cqi,81603,4.39
+Uplink RBLER,76124,4.1
+prb_ul_pct,56658,3.05
+FT_PRB used for PUSCH load,56658,3.05
+OG_N.User.RRCConn.Active.DL.Avg,56658,3.05
+OG_Physical Resource Blocks Load DL,56658,3.05
+OG_Physical Resource Blocks Load UL,56658,3.05
+ul_interf_dbm,56671,3.05
+FT_AVG NB OF UE QUEUED DL(number),56658,3.05
+prb_dl_pct,56658,3.05
+OG_5G/NR UL Traffic Volume,102,0.01
+OG_5G/NR DL Traffic Volume,102,0.01
+dl_traffic_gb,102,0.01
+FT_5G/NR DL&UL TRAFFIC VOLUME (GBYTES),102,0.01
+ul_traffic_gb,102,0.01
+cell,0,0.0
+site,0,0.0
+time,0,0.0
+users_rrc,0,0.0
+site_3,0,0.0
+nr_cell_id,0,0.0
+integrity,0,0.0
+users_nsa,0,0.0
+OG_Average Nb of NSA DC Users,0,0.0
+FT_RRC_Max,0,0.0
+N.NsaDc.DRB.Add.Att.Fail.TNL.S1,0,0.0
+N.NsaDc.DRB.Add.Att,0,0.0
+N.NsaDc.DRB.Add.Att.Fail.TNL.X2,0,0.0
+N.NsaDc.DRB.Add.Att.Fail.TNL.X2.Res,0,0.0
+N.NsaDc.DRB.Add.Att.Succ,0,0.0
+N.NsaDc.DRB.Add.Att.Fail.TNL.S1.Res,0,0.0
+N.NsaDc.DRB.Add.Succ,0,0.0
+N.NsaDc.InterSgNB.SgNB.Add.Ack,0,0.0
+N.NsaDc.InterSgNB.SgNB.Add.Succ,0,0.0
+N.NsaDc.InterSgNB.SgNB.Add.Att,0,0.0
+N.NsaDc.SgNB.Add.Att,0,0.0
+N.NsaDc.SgNB.Add.Att__dup1,0,0.0
+N.NsaDc.SgNB.Add.Fail.Radio,0,0.0
+N.NsaDc.SgNB.Add.Ack,0,0.0
+N.NsaDc.SgNB.Add.Fail.Radio.License,0,0.0
+N.NsaDc.SgNB.Add.Fail.Radio.NoRes,0,0.0
+N.NsaDc.SgNB.Add.Fail.TNL,0,0.0
+N.NsaDc.SgNB.Add.Fail.Radio.UeCapability,0,0.0
+N.NsaDc.SgNB.Add.Succ,0,0.0
+N.NsaDc.SgNB.Add.Succ__dup1,0,0.0
+N.NsaDc.SgNB.Rel.InitialAdd.RachFail,0,0.0
+SgNB Addition Success Rate(Failure Times),0,0.0

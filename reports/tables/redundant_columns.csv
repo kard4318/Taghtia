@@ -1,0 +1,46 @@
+tech,colonne A,colonne B (identique)
+4G,congestion_pct,FT_AVERAGE NUMBER OF UE QUEUED DL
+4G,dl_user_thp_kbps_all,dl_user_thp_kbps
+4G,FT_ERAB SETUP SUCCESS RATE (ALL)(%),FT_ERAB SETUP SUCCESS RATE (init)
+4G,FT_INTER-RAT HO SUCCESS RATE (LTE TO GSM),FT_INTER-RAT HO SUCCESS RATE FOR SRVCC (LTE TO GSM)(%)
+5G,dl_traffic_gb,OG_5G/NR DL Traffic Volume
+5G,ul_traffic_gb,OG_5G/NR UL Traffic Volume
+5G,dl_user_thp_kbps,OG_Ave 5G/NR DL User Thrput (kbps)
+5G,ul_user_thp_kbps,OG_Ave 5G/NR UL User Thrput (kbps)
+5G,users_nsa,users_rrc
+5G,users_nsa,OG_Average Nb of NSA DC Users
+5G,FT_AVG NB OF UE QUEUED DL(number),OG_N.User.RRCConn.Active.DL.Avg
+5G,FT_Inter-SgNB PSCell Change Success Rate (NSA)(%),OG_Inter-SgNB PSCell Change Success Rate
+5G,FT_Intra-SgNB PSCell Change SR(%),OG_Intra-SgNB PSCell Change Success Rate
+5G,drop_rate_pct,OG_5G/NR NSA Drop Call Rate
+5G,users_rrc,OG_Average Nb of NSA DC Users
+5G,prb_dl_pct,OG_Physical Resource Blocks Load DL
+5G,prb_ul_pct,OG_Physical Resource Blocks Load UL
+5G,OG_5G/NR NSA Setup Success Rate,ARCH_QoS SgNB Addition SR
+5G,OG_5G/NR NSA Setup Success Rate,NSA SgNB addition success rate(%)
+5G,OG_5G/NR NSA Setup Success Rate,sgnb_add_sr_pct
+5G,OG_5G/NR NSA Setup Success Rate,SgNB Addition Success Rate (CU)
+5G,OG_5G/NR NSA Setup Success Rate,SgNB Addition Success Rate(%)
+5G,ARCH_QoS SgNB Addition SR,NSA SgNB addition success rate(%)
+5G,ARCH_QoS SgNB Addition SR,sgnb_add_sr_pct
+5G,ARCH_QoS SgNB Addition SR,SgNB Addition Success Rate (CU)
+5G,ARCH_QoS SgNB Addition SR,SgNB Addition Success Rate(%)
+5G,NSA SgNB addition success rate(%),sgnb_add_sr_pct
+5G,NSA SgNB addition success rate(%),SgNB Addition Success Rate (CU)
+5G,NSA SgNB addition success rate(%),SgNB Addition Success Rate(%)
+5G,sgnb_add_sr_pct,SgNB Addition Success Rate (CU)
+5G,sgnb_add_sr_pct,SgNB Addition Success Rate(%)
+5G,SgNB Addition Success Rate (CU),SgNB Addition Success Rate(%)
+5G,N.NsaDc.DRB.Add.Att.Fail.TNL.S1.Res,N.NsaDc.DRB.Add.Att.Fail.TNL.X2
+5G,N.NsaDc.DRB.Add.Att.Fail.TNL.S1.Res,N.NsaDc.DRB.Add.Att.Fail.TNL.X2.Res
+5G,N.NsaDc.DRB.Add.Att.Fail.TNL.S1.Res,N.NsaDc.SgNB.Add.Fail.Radio.License
+5G,N.NsaDc.DRB.Add.Att.Fail.TNL.S1.Res,N.NsaDc.SgNB.Add.Fail.Radio.NoRes
+5G,N.NsaDc.DRB.Add.Att.Fail.TNL.X2,N.NsaDc.DRB.Add.Att.Fail.TNL.X2.Res
+5G,N.NsaDc.DRB.Add.Att.Fail.TNL.X2,N.NsaDc.SgNB.Add.Fail.Radio.License
+5G,N.NsaDc.DRB.Add.Att.Fail.TNL.X2,N.NsaDc.SgNB.Add.Fail.Radio.NoRes
+5G,N.NsaDc.DRB.Add.Att.Fail.TNL.X2.Res,N.NsaDc.SgNB.Add.Fail.Radio.License
+5G,N.NsaDc.DRB.Add.Att.Fail.TNL.X2.Res,N.NsaDc.SgNB.Add.Fail.Radio.NoRes
+5G,N.NsaDc.SgNB.Add.Att,N.NsaDc.SgNB.Add.Att__dup1
+5G,N.NsaDc.SgNB.Add.Fail.Radio,N.NsaDc.SgNB.Add.Fail.Radio.UeCapability
+5G,N.NsaDc.SgNB.Add.Fail.Radio.License,N.NsaDc.SgNB.Add.Fail.Radio.NoRes
+5G,N.NsaDc.SgNB.Add.Succ,N.NsaDc.SgNB.Add.Succ__dup1

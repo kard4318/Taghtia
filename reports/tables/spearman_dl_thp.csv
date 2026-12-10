@@ -1,0 +1,8 @@
+,4G,5G
+dl_thp_traffic_weighted,1.0,1.0
+dl_user_thp_mbps_mean,0.96,0.98
+cqi_mean,0.68,0.01
+prb_dl_pct_mean,-0.5,0.47
+users_rrc_mean,-0.14,0.59
+ul_interf_dbm_mean,-0.31,0.59
+dl_traffic_gb_sum,0.01,0.63
