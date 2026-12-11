@@ -1,4 +1,4 @@
-# Taghtia — zones blanches de la téléphonie mobile en Tunisie
+# Taghtia — zones blanches de la téléphonie mobile en Tunisie.
 
 Projet universitaire SIG (ArcGIS Online + apprentissage automatique).
 
